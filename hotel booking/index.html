@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StayEase Hotel - Luxury Booking</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-nav shadow">
+  <div class="container">
+    <a class="navbar-brand fw-bold fs-3" href="#">StayEase</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Offcanvas Menu -->
+    <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="menu">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title">StayEase Menu</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+      </div>
+
+      <div class="offcanvas-body">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="rooms.html">Rooms</a></li>
+          <li class="nav-item"><a class="nav-link" href="booking.html">Booking</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+
+        <a href="booking.html" class="btn btn-warning mt-3 w-100 fw-bold">Book Now</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+
+<!-- HERO CAROUSEL -->
+<section class="hero-section">
+  <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+
+    <div class="carousel-inner">
+
+      <div class="carousel-item active hero-slide" style="background-image:url('https://images.pexels.com/photos/258154/pexels-photo-258154.jpeg');">
+        <div class="overlay"></div>
+        <div class="container hero-content text-center">
+          <h1 class="display-4 fw-bold">Luxury Hotel Experience</h1>
+          <p class="lead">Best Rooms • Premium Service • Affordable Price</p>
+          <a href="rooms.html" class="btn btn-warning btn-lg fw-bold">Explore Rooms</a>
+        </div>
+      </div>
+
+      <div class="carousel-item hero-slide" style="background-image:url('https://images.pexels.com/photos/271624/pexels-photo-271624.jpeg');">
+        <div class="overlay"></div>
+        <div class="container hero-content text-center">
+          <h1 class="display-4 fw-bold">Book Your Perfect Stay</h1>
+          <p class="lead">Enjoy comfort & luxury in every moment</p>
+          <a href="booking.html" class="btn btn-warning btn-lg fw-bold">Book Now</a>
+        </div>
+      </div>
+
+      <div class="carousel-item hero-slide" style="background-image:url('https://images.pexels.com/photos/164595/pexels-photo-164595.jpeg');">
+        <div class="overlay"></div>
+        <div class="container hero-content text-center">
+          <h1 class="display-4 fw-bold">Feel Like Home</h1>
+          <p class="lead">Family rooms and premium suites available</p>
+          <a href="contact.html" class="btn btn-warning btn-lg fw-bold">Contact Us</a>
+        </div>
+      </div>
+
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+
+  </div>
+</section>
+
+
+<!-- BOOKING BAR -->
+<section class="booking-bar py-4">
+  <div class="container">
+    <div class="row g-3 align-items-center bg-white shadow p-4 rounded-4">
+
+      <div class="col-md-3">
+        <label class="fw-bold">Check-in</label>
+        <input type="date" class="form-control">
+      </div>
+
+      <div class="col-md-3">
+        <label class="fw-bold">Check-out</label>
+        <input type="date" class="form-control">
+      </div>
+
+      <div class="col-md-3">
+        <label class="fw-bold">Room Type</label>
+        <select class="form-select">
+          <option>Deluxe</option>
+          <option>Luxury Suite</option>
+          <option>Family Room</option>
+        </select>
+      </div>
+
+      <div class="col-md-3 d-grid">
+        <label class="fw-bold invisible">Search</label>
+        <button class="btn btn-primary btn-lg fw-bold">Search</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- POPULAR ROOMS -->
+<section class="py-5 bg-light">
+  <div class="container text-center">
+    <h2 class="fw-bold">Popular Rooms</h2>
+    <p class="text-muted">Choose the best rooms with premium facilities</p>
+
+    <div class="row g-4 mt-4">
+
+      <div class="col-md-4">
+        <div class="card room-card border-0 shadow-lg">
+          <img src="https://images.pexels.com/photos/164595/pexels-photo-164595.jpeg" class="card-img-top" alt="">
+          <div class="card-body">
+            <h5 class="fw-bold">Deluxe Room</h5>
+            <p class="text-muted">₹2,999 / Night</p>
+            <button class="btn btn-outline-primary w-100 fw-bold" data-bs-toggle="modal" data-bs-target="#bookingModal">
+              Book Now
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card room-card border-0 shadow-lg">
+          <img src="https://images.pexels.com/photos/271624/pexels-photo-271624.jpeg" class="card-img-top" alt="">
+          <div class="card-body">
+            <h5 class="fw-bold">Luxury Suite</h5>
+            <p class="text-muted">₹5,999 / Night</p>
+            <button class="btn btn-outline-primary w-100 fw-bold" data-bs-toggle="modal" data-bs-target="#bookingModal">
+              Book Now
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card room-card border-0 shadow-lg">
+          <img src="https://images.pexels.com/photos/262048/pexels-photo-262048.jpeg" class="card-img-top" alt="">
+          <div class="card-body">
+            <h5 class="fw-bold">Family Room</h5>
+            <p class="text-muted">₹3,999 / Night</p>
+            <button class="btn btn-outline-primary w-100 fw-bold" data-bs-toggle="modal" data-bs-target="#bookingModal">
+              Book Now
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- SERVICES -->
+<section class="py-5">
+  <div class="container text-center">
+    <h2 class="fw-bold">Why Choose StayEase?</h2>
+    <p class="text-muted">We provide best hotel services for our customers</p>
+
+    <div class="row g-4 mt-4">
+
+      <div class="col-md-3">
+        <div class="service-box shadow rounded-4 p-4">
+          <i class="bi bi-wifi fs-1 text-primary"></i>
+          <h5 class="fw-bold mt-3">Free Wi-Fi</h5>
+          <p class="text-muted">High speed internet access</p>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="service-box shadow rounded-4 p-4">
+          <i class="bi bi-headset fs-1 text-primary"></i>
+          <h5 class="fw-bold mt-3">24/7 Support</h5>
+          <p class="text-muted">Always ready to help you</p>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="service-box shadow rounded-4 p-4">
+          <i class="bi bi-geo-alt fs-1 text-primary"></i>
+          <h5 class="fw-bold mt-3">Prime Location</h5>
+          <p class="text-muted">Near attractions & city center</p>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="service-box shadow rounded-4 p-4">
+          <i class="bi bi-cup-hot fs-1 text-primary"></i>
+          <h5 class="fw-bold mt-3">Luxury Dining</h5>
+          <p class="text-muted">Best food & buffet services</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- TESTIMONIALS -->
+<section class="py-5 bg-light">
+  <div class="container text-center">
+    <h2 class="fw-bold">Customer Reviews</h2>
+    <p class="text-muted">What our guests say about us</p>
+
+    <div class="row g-4 mt-4">
+
+      <div class="col-md-4">
+        <div class="card shadow border-0 p-4 rounded-4">
+          <p>"Best hotel experience. Staff is very friendly and rooms are clean."</p>
+          <h6 class="fw-bold text-primary">- Rahul Sharma</h6>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card shadow border-0 p-4 rounded-4">
+          <p>"Luxury rooms at affordable price. I loved the breakfast service."</p>
+          <h6 class="fw-bold text-primary">- Priya Verma</h6>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card shadow border-0 p-4 rounded-4">
+          <p>"Amazing location and comfortable stay. Highly recommended."</p>
+          <h6 class="fw-bold text-primary">- Amit Singh</h6>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer text-white pt-5 pb-3">
+  <div class="container">
+    <div class="row">
+
+      <div class="col-md-4">
+        <h4 class="fw-bold">StayEase</h4>
+        <p>Luxury Hotel Booking Website with premium rooms and services.</p>

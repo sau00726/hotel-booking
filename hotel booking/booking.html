@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking - StayEase</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <h2 class="logo">StayEase</h2>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="rooms.html">Rooms</a>
+      <a href="booking.html" class="active">Booking</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button class="dark-btn" onclick="toggleDarkMode()">🌙</button>
+  </header>
+
+  <section class="page-banner">
+    <h1>Book Your Stay</h1>
+    <p>Fill details & confirm booking</p>
+  </section>
+
+  <section class="section">
+    <div class="form-box">
+
+      <h2 class="form-title">Booking Form</h2>
+
+      <form id="bookingForm">
+        <label>Full Name</label>
+        <input type="text" id="name" required>
+
+        <label>Email</label>
+        <input type="email" id="email" required>
+
+        <label>Phone Number</label>
+        <input type="text" id="phone" required>
+
+        <label>Room Type</label>
+        <select id="room" required>
+          <option value="">--Select Room--</option>
+          <option>Single Room</option>
+          <option>Deluxe Room</option>
+          <option>Family Room</option>
+          <option>Luxury Suite</option>
+        </select>
+
+        <label>Check-in Date</label>
+        <input type="date" id="checkin" required>
+
+        <label>Check-out Date</label>
+        <input type="date" id="checkout" required>
+
+        <label>Guests</label>
+        <input type="number" id="guests" min="1" max="10" required>
+
+        <button type="submit" class="btn">Confirm Booking</button>
+      </form>
+
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 StayEase Hotel Booking | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rooms - StayEase</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <h2 class="logo">StayEase</h2>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="rooms.html" class="active">Rooms</a>
+      <a href="booking.html">Booking</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button class="dark-btn" onclick="toggleDarkMode()">🌙</button>
+  </header>
+
+  <section class="page-banner">
+    <h1>Our Rooms</h1>
+    <p>Luxury & comfort at the best price</p>
+  </section>
+
+  <section class="section">
+
+    <div class="filter-box">
+      <h3>Filter Rooms</h3>
+      <select id="priceFilter" onchange="filterRooms()">
+        <option value="all">All Prices</option>
+        <option value="low">Below ₹3000</option>
+        <option value="mid">₹3000 - ₹5000</option>
+        <option value="high">Above ₹5000</option>
+      </select>
+    </div>
+
+    <div class="cards" id="roomList">
+
+      <div class="card" data-price="low">
+        <img src="https://images.pexels.com/photos/1457842/pexels-photo-1457842.jpeg" alt="Room">
+        <span class="price-tag">₹1,499/Night</span>
+        <h3>Single Room</h3>
+        <p>Perfect for solo travelers</p>
+        <a href="booking.html" class="btn-small">Book Now</a>
+      </div>
+
+      <div class="card" data-price="low">
+        <img src="https://images.pexels.com/photos/164595/pexels-photo-164595.jpeg" alt="Room">
+        <span class="price-tag">₹2,999/Night</span>
+        <h3>Deluxe Room</h3>
+        <p>AC • WiFi • Breakfast</p>
+        <a href="booking.html" class="btn-small">Book Now</a>
+      </div>
+
+      <div class="card" data-price="mid">
+        <img src="https://images.pexels.com/photos/262048/pexels-photo-262048.jpeg" alt="Room">
+        <span class="price-tag">₹3,999/Night</span>
+        <h3>Family Room</h3>
+        <p>2 Beds • Kitchen • Spacious</p>
+        <a href="booking.html" class="btn-small">Book Now</a>
+      </div>
+
+      <div class="card" data-price="high">
+        <img src="https://images.pexels.com/photos/271624/pexels-photo-271624.jpeg" alt="Room">
+        <span class="price-tag">₹5,999/Night</span>
+        <h3>Luxury Suite</h3>
+        <p>Balcony • Pool View • King Bed</p>
+        <a href="booking.html" class="btn-small">Book Now</a>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 StayEase Hotel Booking | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
